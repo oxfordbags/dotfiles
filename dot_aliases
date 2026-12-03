@@ -31,7 +31,7 @@ alias tt='open ~/Documents/Manuals/oh-my-tmux.pdf'
 alias v='nvim'
 alias vi='nvim'
 alias vim='nvim'
-alias vps='ssh chris@170.64.236.247'
+alias vps='ssh chris@minkroft'
 alias yt="yt-dlp -x --audio-format wav"
 
 # Convert FLAC
